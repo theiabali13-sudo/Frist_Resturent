@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body, button, input, textarea {
+  font-family: 'Cairo', sans-serif !important;
+}
+
+/* حاوية صفحة اتمام الطلب */
+.checkout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1rem 5rem;
+}
+
+/* عنوان "ملخص الطلب" */
+.checkout .title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+  border-bottom: 4px solid #1a1a1a;
+  display: inline-block;
+  padding-bottom: .4rem;
+}
+
+/* قسمين: يسار المحتوى الرئيسي، يمين معلومات السلة */
+.checkout_gap {
+  display: grid;
+  grid-template-columns: 100fr 100fr;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+
+/* صندوق عناصر السلة */
+.cart-items {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: .6rem;
+  padding: 1.5rem 1.5rem 2rem;
+  min-height: 260px;
+  /* margin-bottom: 2rem; */
+  /* width: 30%; */
+}
+
+/* عنوان صغير داخل الصندوق */
+.cart-items h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+}
+
+/* كل سطر طبق */
+.cart-items p {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: .5rem;
+  font-size: .95rem;
+}
+
+.cart-items .grand-total .name {
+  font-weight: 500;
+}
+
+.cart-items .price {
+  color: #444;
+}
+
+/* السطر الاخير (الإجمالي) */
+.cart-items .grand-total {
+  margin-top: 1.3rem;
+  padding-top: 1rem;
+  border-top: 1px dashed #ddd;
+  font-weight: 700;
+}
+
+/* زر عرض السلة */
+.cart-items .btn {
+  margin-top: 1.2rem;
+  background: #f6c21a;
+  color: #000;
+  border: none;
+  display: inline-block;
+}
+
+/* الصندوق اليمين: معلوماتك + العنوان + زر واتساب */
+.user-info {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: .6rem;
+  padding: 1.5rem 1.3rem 1.3rem;
+  /* width: 30%; */
+}
+
+.user-info h3 {
+  font-size: 1.05rem;
+  margin-bottom: .8rem;
+  font-weight: 600;
+}
+
+.user-info p {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: .35rem;
+  font-size: .9rem;
+  color: #222;
+}
+
+.user-info i {
+  color: #000;
+}
+
+.user-info .btn {
+  width: 100%;
+  margin-top: .5rem;
+  border: none;
+}
+
+/* زر الواتساب اخر واحد */
+.user-info .btn:last-child {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* الازرار الثلاثة تحت بعضها في الموبايل */
+@media (max-width: 992px) {
+  .checkout {
+    grid-template-columns: 1fr;
+  }
+  .cart-items p {
+    flex-wrap: wrap;
+  }
+  .user-info {
+    order: -1;
+  }
+}
+
+/* شريط الازرار السفلي الذي ظهر عندك (ثلاثة ازرار صف واحد) */
+.checkout .actions-row {
+  display: flex;
+  gap: 0;
+  margin-top: 2rem;
+}
+
+.checkout .actions-row .btn {
+  flex: 1 1 0;
+  border-radius: 0;
+  background: #f6c21a;
+  border: 1px solid #f6c21a;
+  color: #000;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media (max-width: 576px) {
+  .checkout .actions-row {
+    flex-direction: column;
+  }
+  .checkout .actions-row .btn {
+    width: 100%;
+  }
+}
+
+/* end */
+
